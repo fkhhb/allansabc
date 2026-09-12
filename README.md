@@ -139,11 +139,11 @@ Things a human needs to decide or verify before this is fully finished:
    `2-opening-hours.yml`, so correcting the hours corrects the copy too.
 4. **Phone number.** None published anywhere. Bookings currently route to
    Instagram and Facebook DMs, which matches how they actually operate.
-5. **Anniversary date.** Not fixed. Instagram said 6 September 2026, the venue
-   says that is off and it will most likely land in October. The homepage badge
-   and event box therefore say "date coming soon". Put the real date into
-   `content/5-sections.yml` (`event.date_line`) and `content/1-the-basics.yml`
-   (`badge.text`) once it is decided.
+5. **Anniversary closing time.** The date is settled: **Saturday 17 October 2026,
+   from 11:00**, confirmed by the venue on 10 Sept 2026 and live on the site. The
+   only loose end is when it finishes. The client said "seven, eight" and left it
+   there, so the badge and event box say "till late". Pin it down and put the real
+   time into `content/5-sections.yml` (`event.date_line`).
 6. **Fish Evening** is deliberately held until January. See `site/_modules/README.md`.
 
 ## Conventions

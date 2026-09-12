@@ -37,13 +37,13 @@ gallery:
 
 event:
   show: yes
-  # The date is not fixed yet. When it is, put it here in place of
-  # "Date coming soon" and update the badge text in 1-the-basics.yml too.
-  date_line: Date coming soon
+  # The date is confirmed. If it ever moves, change it here and update the
+  # badge text in 1-the-basics.yml too.
+  date_line: Saturday 17 October · 11:00 till late
   heading: Ten years of Allan's
-  text: A decade on Rykestraße. Food, a great deal of rosé, records, and everyone who has kept the place going since 2015. We are still settling on the day, so consider this fair warning.
-  handwritten_line: We'll shout as soon as it's set.
-  button_label: Follow for the date
+  text: A decade on Rykestraße. Food, a great deal of rosé, records, and everyone who has kept the place going since 2015.
+  handwritten_line: Saturday the 17th. Bring everyone.
+  button_label: Save your spot
   button_link: https://www.instagram.com/allans_abc/
 
 

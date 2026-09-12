@@ -34,7 +34,7 @@ Click the file name. It opens ready to type in.
 | The big title, tagline, or "about us" text | [`1-the-basics.yml`](https://github.com/fkhhb/allansabc/edit/main/content/1-the-basics.yml) |
 | The event box, booking boxes, cash-only notice | [`5-sections.yml`](https://github.com/fkhhb/allansabc/edit/main/content/5-sections.yml) |
 | The little facts at the bottom (dogs, terrace, parking) | [`5-sections.yml`](https://github.com/fkhhb/allansabc/edit/main/content/5-sections.yml), under `facts:` |
-| The anniversary date, once it is decided | Two files, see "Putting the anniversary date in" |
+| The anniversary date, if it moves | Two files, see "Changing the anniversary date" |
 | Hide a whole section for a while | [`5-sections.yml`](https://github.com/fkhhb/allansabc/edit/main/content/5-sections.yml) (see "Turning things off") |
 
 If a link asks you to sign in, sign in to GitHub first and click it again. If it
@@ -154,31 +154,31 @@ the `file:` lines in `3-menu.yml` to match.
 
 ---
 
-## Putting the anniversary date in
+## Changing the anniversary date
 
-The date is not fixed, so the site says **"date coming soon"** in two places.
-When the day is decided, change both. They are the only two lines involved.
+The date is in: **Saturday 17 October, from 11:00**. It appears in two places, and
+if the day ever moves you have to change both or the page contradicts itself.
 
 In [`5-sections.yml`](https://github.com/fkhhb/allansabc/edit/main/content/5-sections.yml):
 
 ```yaml
 event:
-  date_line: Saturday 10 October · 11:00–20:00      ← was: Date coming soon
+  date_line: Saturday 17 October · 11:00 till late
 ```
 
 In [`1-the-basics.yml`](https://github.com/fkhhb/allansabc/edit/main/content/1-the-basics.yml):
 
 ```yaml
 badge:
-  text: ★ 10 years · Sat 10 Oct                     ← was: ★ 10 years · Date coming soon
+  text: ★ 10 years · Sat 17 Oct
 ```
 
 Keep the badge short. It sits on the photo at the top of the homepage and it is
 one line, so a long date will crowd it.
 
-While you're there, `event.text` says "we are still settling on the day" and the
-button says "Follow for the date". Once the date is up, that paragraph can lose
-its last sentence, and the button reads better as `Save your spot`.
+It says "till late" because the finishing time was never pinned down past "seven
+or eight". Once you know, put the real one in `date_line`, for example
+`Saturday 17 October · 11:00–20:00`.
 
 ---
 
