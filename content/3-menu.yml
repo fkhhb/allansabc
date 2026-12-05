@@ -30,12 +30,15 @@ intro: Aussie brunch, cooked by a Frenchman. The eggs Benny turns up in a hundre
 
 carousel:
   - dish-eggs-benny
+  - dish-prawn-roll
   - dish-benny-rose
   - dish-french-toast
+  - dish-fish-burger
   - dish-benny-salmon
   - dish-open-toast
   - dish-bowl
   - dish-sweet
+  - dish-benny-brioche
 
 
 # --- The full menu PDFs ------------------------------------------------------
