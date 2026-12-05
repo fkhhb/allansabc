@@ -70,6 +70,66 @@ def load_content() -> dict:
     return data
 
 
+def apply_dates(data: dict) -> None:
+    """Switch dated content on and off by itself.
+
+    Anything with an  until:  date shows up to and including that day (Berlin
+    time), then disappears. GitHub rebuilds the site every night, so nobody has
+    to remember to take an event down. Set BUILD_DATE=2026-12-19 to preview a
+    future day locally.
+    """
+    import datetime as dt
+    import os
+    from zoneinfo import ZoneInfo
+
+    override = os.environ.get("BUILD_DATE")
+    today = (dt.date.fromisoformat(override) if override
+             else dt.datetime.now(ZoneInfo("Europe/Berlin")).date())
+
+    def active(item) -> bool:
+        if not isinstance(item, dict) or not item.get("until"):
+            return True
+        until = item["until"]
+        if isinstance(until, str):
+            try:
+                until = dt.date.fromisoformat(until.strip())
+            except ValueError:
+                fail(f"'until: {until}' is not a date. Write it like 2026-12-18.")
+                return True
+        return today <= until
+
+    # Note under the opening hours: a list of lines, some with an end date.
+    hours = data.get("opening_hours", {})
+    note = hours.get("note")
+    if isinstance(note, list):
+        lines = [(n.get("text", "") if isinstance(n, dict) else str(n)).strip()
+                 for n in note if active(n)]
+        hours["note"] = " ".join(line for line in lines if line)
+
+    # Event box and badge: the first event in the list that has not ended yet.
+    sections = data.get("sections", {})
+    events = sections.get("events")
+    if isinstance(events, list):
+        current = next((e for e in events if isinstance(e, dict) and active(e)), None)
+        badge = data.get("the_basics", {}).setdefault("badge", {})
+        if current is None:
+            sections["event"] = {"show": False}
+            badge["show"] = False
+        else:
+            event = {k: current.get(k, "") for k in (
+                "date_line", "heading", "text", "handwritten_line",
+                "button_label", "button_link")}
+            event["show"] = True
+            sections["event"] = event
+            if current.get("photo"):
+                data.setdefault("photos", {})["event"] = {
+                    "file": current["photo"],
+                    "description": current.get("photo_description", ""),
+                }
+            badge["show"] = bool(current.get("badge"))
+            badge["text"] = current.get("badge", "")
+
+
 def check_required(data: dict) -> None:
     """Catch the mistakes that would produce a broken-looking page."""
     required = {
@@ -363,6 +423,7 @@ def main() -> int:
         report()
         return 1
 
+    apply_dates(data)
     check_required(data)
     check_files_exist(data)
     if problems:

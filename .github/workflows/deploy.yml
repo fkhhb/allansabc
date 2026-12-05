@@ -16,6 +16,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:        # lets you re-publish by hand from the Actions tab
+  schedule:
+    # Every night just after midnight Berlin time (23:05 UTC), so events and
+    # closures with an "until:" date come down by themselves.
+    - cron: "5 23 * * *"
 
 permissions:
   contents: read

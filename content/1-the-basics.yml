@@ -58,6 +58,8 @@ links:
 
 # --- The little badge in the top corner of the homepage ----------------------
 # Set show to  no  to hide it completely.
+# While there are events listed in 5-sections.yml, each event sets its own
+# badge there and this one is ignored.
 
 badge:
   show: yes
