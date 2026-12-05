@@ -57,7 +57,7 @@ menus:
     file: assets/menus/allans-abc-drinks-menu.pdf
 
 # The small print under the menu buttons.
-menu_note: Sourdough comes from le Brot Bäckerei. Gluten-free bread from Jute Bäckerei in Mitte, plus €1.50. Full allergen list is on the menu. Cash only, and we don't split bills.
+menu_note: Sourdough comes from le Brot Bäckerei. Gluten-free bread from Jute Bäckerei in Mitte, plus €1.50. Full allergen list is on the menu. Cash and PayPal, and we don't split bills.
 
 
 # --- The drinks panel --------------------------------------------------------
@@ -65,4 +65,4 @@ menu_note: Sourdough comes from le Brot Bäckerei. Gluten-free bread from Jute B
 drinks_panel:
   heading: Coffee, tea & the good stuff
   intro: Coffee roasted in Berlin, and everything that comes after it. Spritzes from ten, Bloody Marys for the brave, frosé when the terrace gets going.
-  note: "Margaritas: cheaper than therapy. All prices in €, cash only, and we don't split bills."
+  note: "Margaritas: cheaper than therapy. All prices in €, cash and PayPal, and we don't split bills."

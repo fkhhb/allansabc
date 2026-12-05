@@ -118,8 +118,8 @@ visit:
     show: yes
     # Leave icon blank for no symbol at all.
     icon:
-    heading: We only take cash
-    text: No cards, no phones, no exceptions. There's an ATM on Danziger Straße, two minutes away. Sorry, and thank you for not making it awkward.
+    heading: We take cash and PayPal
+    text: No cards. There's an ATM on Danziger Straße, two minutes away. Sorry, and thank you for not making it awkward.
 
   # The list of practical facts. Add or remove lines freely.
   facts:

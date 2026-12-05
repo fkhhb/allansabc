@@ -37,11 +37,11 @@ days:
 
   - day: Saturday
     open: "09:30"
-    close: "16:00"
+    close: "18:00"
 
   - day: Sunday
     open: "09:30"
-    close: "16:00"
+    close: "18:00"
 
 
 # --- The note underneath the hours -------------------------------------------
@@ -50,7 +50,7 @@ days:
 
 note: >-
   Two vibes now: Allan has gone fishing on weekdays (Wed to Fri, 11am till 4pm, brunch, lunch and apéro)
-  and boozy brunch on the weekend (Sat and Sun from 9.30am till 4pm kitchen, bar till later).
+  and boozy brunch on the weekend (Sat and Sun from 9.30am, kitchen till 4pm, bar till 6pm).
   Sat 5 Dec privatised for a 49th birthday, so closed for normal Saturday boozy brunch. Reopening as normal Sunday 6 Dec for boozy brunch.
   Thu 10 Dec privatised again for another private event.
   Xmas trading hours: closed from 21 to 29 Dec, reopening 30 Dec non stop.
@@ -63,4 +63,4 @@ note: >-
 footer_summary:
   - Mon & Tue · Closed
   - Wed–Fri · 11:00–16:00
-  - Sat–Sun · 09:30–16:00 kitchen, bar till later
+  - Sat–Sun · 09:30–18:00, kitchen till 16:00

@@ -16,7 +16,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ b.name }} · {{ b.seo_line }}, {{ b.address.area }} {{ b.address.city }}</title>
-<meta name="description" content="Aussie brunch, French apéro and rosé all day on {{ b.address.street }}, {{ b.address.area }}. Ten years in {{ b.address.city }}. Bookings via Instagram. Cash only.">
+<meta name="description" content="Aussie brunch, French apéro and rosé all day on {{ b.address.street }}, {{ b.address.area }}. Ten years in {{ b.address.city }}. Bookings via Instagram. Cash and PayPal.">
 <link rel="canonical" href="https://allansabc.com/">
 
 <meta property="og:type" content="restaurant">
@@ -55,7 +55,7 @@
   "image": "https://allansabc.com/{{ photos.hero.file }}",
   "servesCuisine": ["Brunch", "Australian", "French", "Mediterranean"],
   "priceRange": "€€",
-  "paymentAccepted": "Cash",
+  "paymentAccepted": "Cash, PayPal",
   "currenciesAccepted": "EUR",
   "address": {
     "@type": "PostalAddress",
@@ -175,7 +175,7 @@
     <p class="hero__meta">
       <span>★ 4.4 · 1,550 Google reviews</span>
       <span>{{ b.address.street }}, {{ b.address.area }}</span>
-      <span>Cash only</span>
+      <span>Cash and PayPal</span>
     </p>
   </div>
 </section>
@@ -457,7 +457,7 @@
 {% for line in opening_hours.footer_summary %}
           <li>{{ line }}</li>
 {% endfor %}
-          <li style="margin-top:.5rem"><strong>Cash only</strong></li>
+          <li style="margin-top:.5rem"><strong>Cash and PayPal</strong></li>
         </ul>
       </div>
 
