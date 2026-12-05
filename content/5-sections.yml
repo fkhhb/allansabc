@@ -37,13 +37,13 @@ gallery:
 
 event:
   show: yes
-  # The date is confirmed. If it ever moves, change it here and update the
-  # badge text in 1-the-basics.yml too.
-  date_line: Saturday 17 October · 11:00 till late
-  heading: Ten years of Allan's
-  text: A decade on Rykestraße. Food, a great deal of rosé, records, and everyone who has kept the place going since 2015.
-  handwritten_line: Saturday the 17th. Bring everyone.
-  button_label: Save your spot
+  # If the date ever moves, change it here and update the badge text in
+  # 1-the-basics.yml too.
+  date_line: Friday 18 December · 6pm till 10pm
+  heading: All you can eat Raclette
+  text: "Also coming up: Oyster and bubbles on 31 December from 4pm till 8pm, and our famous bottomless Rosé & mimosa on 1 January."
+  handwritten_line: Friday the 18th. Book your spot.
+  button_label: Book your spot
   button_link: https://www.instagram.com/allans_abc/
 
 

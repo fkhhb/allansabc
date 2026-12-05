@@ -18,36 +18,42 @@
 
 days:
   - day: Monday
-    open: "10:00"
-    close: "16:00"
+    closed: yes
 
   - day: Tuesday
     closed: yes
 
   - day: Wednesday
-    closed: yes
+    open: "11:00"
+    close: "16:00"
 
   - day: Thursday
-    open: "10:00"
+    open: "11:00"
     close: "16:00"
 
   - day: Friday
-    open: "10:00"
+    open: "11:00"
     close: "16:00"
 
   - day: Saturday
     open: "09:30"
-    close: "18:00"
+    close: "16:00"
 
   - day: Sunday
     open: "09:30"
-    close: "18:00"
+    close: "16:00"
 
 
 # --- The note underneath the hours -------------------------------------------
 # Good place to explain late nights, events, or sunny-day exceptions.
+# A "See the latest on Instagram" link is added after it automatically.
 
-note: Party nights and events run later than this, and if the sun is out we have been known to just stay open. Instagram has the truth.
+note: >-
+  Two vibes now: Allan has gone fishing on weekdays (Wed to Fri, 11am till 4pm, brunch, lunch and apéro)
+  and boozy brunch on the weekend (Sat and Sun from 9.30am till 4pm kitchen, bar till later).
+  Sat 5 Dec privatised for a 49th birthday, so closed for normal Saturday boozy brunch. Reopening as normal Sunday 6 Dec for boozy brunch.
+  Thu 10 Dec privatised again for another private event.
+  Xmas trading hours: closed from 21 to 29 Dec, reopening 30 Dec non stop.
 
 
 # --- The short version shown in the footer -----------------------------------
@@ -55,7 +61,6 @@ note: Party nights and events run later than this, and if the sun is out we have
 # line for line, but it should not contradict it.
 
 footer_summary:
-  - Mon · 10:00–16:00
-  - Tue & Wed · Closed
-  - Thu–Fri · 10:00–16:00
-  - Sat–Sun · 09:30–18:00
+  - Mon & Tue · Closed
+  - Wed–Fri · 11:00–16:00
+  - Sat–Sun · 09:30–16:00 kitchen, bar till later
